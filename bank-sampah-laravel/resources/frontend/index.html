@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Masuk | Bank Sampah Digital</title>
+<style>#loader{position:fixed;inset:0;z-index:2000;display:grid;place-items:center;background:#0F3D2A}</style>
+<link href="vendor/fonts.css" rel="stylesheet">
+<link href="vendor/bootstrap.min.css" rel="stylesheet">
+<link href="vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+<link href="assets/css/app.css" rel="stylesheet">
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0F3D2A">
+</head>
+<body>
+<div id="loader" role="status" aria-live="polite" aria-label="Memuat data"><div class="ld">
+<svg viewBox="0 0 100 100" aria-hidden="true"><defs><g id="ar"><path d="M50 12A38 38 0 0 1 82.9 31" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/><polygon points="88,28 78,34 88,41" fill="currentColor"/></g></defs>
+<use href="#ar" style="color:#E9B824"/><use href="#ar" transform="rotate(120 50 50)" style="color:#4ADE80"/><use href="#ar" transform="rotate(240 50 50)" style="color:#fff"/></svg>
+<strong>Bank Sampah Digital</strong><span>Memuat data bank sampah…</span><i class="ld-bar"></i></div></div>
+<script>setTimeout(function(){var l=document.getElementById('loader');l&&l.classList.add('hide')},8000)</script>
+<template id="p-login" data-title="Masuk">
+<div class="login">
+  <section class="login-side">
+    <i class="bi bi-recycle spin-slow" aria-hidden="true"></i>
+    <h2>Sampah terpilah, tabungan bertambah.</h2>
+    <p>Kelola tabungan bank sampah dengan pencatatan yang rapi dan transparan.</p>
+    <ul class="poin">
+      <li><i class="bi bi-check2-circle"></i>Saldo dan transaksi tercatat jelas</li>
+      <li><i class="bi bi-check2-circle"></i>Profil nasabah mudah diperbarui</li>
+      <li><i class="bi bi-check2-circle"></i>Akses akun dari perangkat Anda</li>
+    </ul>
+  </section>
+  <section class="auth-panel">
+    <form id="fLogin" class="login-form auth-form" novalidate>
+      <span class="auth-kicker">BANK SAMPAH DIGITAL</span>
+      <h1>Selamat datang</h1>
+      <p class="text-secondary mb-4">Masuk untuk melihat akun dan data bank sampah.</p>
+      <div class="mb-3">
+        <label class="form-label w-100">Nama pengguna
+          <input class="form-control mt-1" name="user" type="text" maxlength="120" autocomplete="username" required>
+          <span class="invalid-feedback">Nama pengguna wajib diisi.</span>
+        </label>
+      </div>
+      <div class="mb-3">
+        <label class="form-label w-100">Kata sandi
+          <input class="form-control mt-1" name="pass" type="password" autocomplete="current-password" required>
+          <span class="invalid-feedback">Kata sandi wajib diisi.</span>
+        </label>
+      </div>
+      <button class="btn btn-primary w-100">Masuk</button>
+      <p class="auth-switch">Belum punya akun? <button type="button" class="btn-link" id="keDaftar">Daftar sebagai nasabah</button></p>
+    </form>
+
+    <form id="fRegister" class="login-form auth-form d-none" novalidate>
+      <span class="auth-kicker">ANGGOTA BARU</span>
+      <h1>Buat akun nasabah</h1>
+      <p class="text-secondary mb-4">Isi data Anda untuk mulai menggunakan layanan.</p>
+      <div class="row g-3">
+        <div class="col-sm-6">
+          <label class="form-label w-100">Nama lengkap
+            <input class="form-control mt-1" name="name" type="text" maxlength="120" autocomplete="name" required>
+            <span class="invalid-feedback">Nama lengkap wajib diisi (maksimal 120 karakter).</span>
+          </label>
+        </div>
+        <div class="col-sm-6">
+          <label class="form-label w-100">Nama pengguna
+            <input class="form-control mt-1" name="username" type="text" pattern="[A-Za-z0-9_-]+" minlength="3" maxlength="30" autocomplete="username" required>
+            <span class="invalid-feedback">Gunakan 3–30 karakter: huruf, angka, tanda hubung, atau garis bawah.</span>
+          </label>
+        </div>
+        <div class="col-12">
+          <label class="form-label w-100">Email
+            <input class="form-control mt-1" name="email" type="email" maxlength="255" autocomplete="email" required>
+            <span class="invalid-feedback">Masukkan alamat email yang valid.</span>
+          </label>
+        </div>
+        <div class="col-sm-6">
+          <label class="form-label w-100">No. HP
+            <input class="form-control mt-1" name="hp" type="tel" pattern="08[0-9]{8,11}" title="Diawali 08, 10-13 digit" autocomplete="tel" required>
+            <span class="invalid-feedback">Nomor harus diawali 08 dan berjumlah 10–13 digit.</span>
+          </label>
+        </div>
+        <div class="col-sm-6">
+          <label class="form-label w-100">Alamat
+            <input class="form-control mt-1" name="address" type="text" maxlength="120" autocomplete="street-address" required>
+            <span class="invalid-feedback">Alamat wajib diisi (maksimal 120 karakter).</span>
+          </label>
+        </div>
+        <div class="col-sm-6">
+          <label class="form-label w-100">Kata sandi
+            <input class="form-control mt-1" name="password" type="password" minlength="8" maxlength="72" autocomplete="new-password" required>
+            <span class="invalid-feedback">Kata sandi harus terdiri dari 8–72 karakter.</span>
+          </label>
+        </div>
+        <div class="col-sm-6">
+          <label class="form-label w-100">Ulangi kata sandi
+            <input class="form-control mt-1" name="password_confirmation" type="password" minlength="8" maxlength="72" autocomplete="new-password" required>
+            <span class="invalid-feedback">Masukkan ulang kata sandi yang sama.</span>
+          </label>
+        </div>
+      </div>
+      <button class="btn btn-primary w-100 mt-4">Buat akun</button>
+      <p class="auth-switch">Sudah punya akun? <button type="button" class="btn-link" id="keMasuk">Masuk</button></p>
+    </form>
+  </section>
+</div>
+</template>
+
+<template id="p-akun" data-title="Akun nasabah">
+  <section class="customer-hero">
+    <div>
+      <span class="auth-kicker">RINGKASAN TABUNGAN</span>
+      <h1>Halo, <span id="customerName"></span></h1>
+      <p>Terima kasih sudah memilah dan menyetorkan sampah.</p>
+    </div>
+    <i class="bi bi-recycle" aria-hidden="true"></i>
+  </section>
+  <div class="customer-grid">
+    <section class="panel customer-profile">
+      <div class="customer-avatar"><i class="bi bi-person"></i></div>
+      <span class="text-secondary small">KARTU ANGGOTA</span>
+      <strong id="customerCode" class="customer-code"></strong>
+      <div class="customer-details">
+        <div><span>Email</span><strong id="customerEmail"></strong></div>
+        <div><span>Alamat</span><strong id="customerAddress"></strong></div>
+        <div><span>No. HP</span><strong id="customerPhone"></strong></div>
+      </div>
+      <div class="d-flex flex-wrap gap-2 mt-3 no-print">
+        <button class="btn btn-sm btn-outline-primary" type="button" data-bs-toggle="modal" data-bs-target="#customerProfileModal"><i class="bi bi-pencil me-1"></i>Ubah profil</button>
+        <button class="btn btn-sm btn-outline-primary" type="button" data-bs-toggle="modal" data-bs-target="#customerPasswordModal"><i class="bi bi-key me-1"></i>Ubah kata sandi</button>
+      </div>
+    </section>
+    <section class="panel customer-balance">
+      <span>Saldo tabungan Anda</span>
+      <strong id="customerBalance">Rp0</strong>
+      <p>Saldo tersedia: <strong id="customerAvailableBalance">Rp0</strong></p>
+      <small>Dana permintaan penarikan yang menunggu persetujuan sudah dicadangkan.</small>
+    </section>
+  </div>
+  <section class="panel customer-monthly mb-3">
+    <div class="section-heading">
+      <div><span class="auth-kicker">RINGKASAN</span><h2>Aktivitas bulanan</h2></div>
+      <select id="customerMonth" class="form-select w-auto" aria-label="Pilih bulan ringkasan"></select>
+    </div>
+    <div class="customer-summary-grid">
+      <div><span>Setoran</span><strong id="monthDeposits">Rp0</strong></div>
+      <div><span>Penarikan</span><strong id="monthWithdrawals">Rp0</strong></div>
+      <div><span>Selisih bersih</span><strong id="monthNet">Rp0</strong></div>
+      <div><span>Berat setoran</span><strong id="monthWeight">0 kg</strong></div>
+    </div>
+  </section>
+  <div class="customer-grid customer-tools-grid">
+    <section class="panel">
+      <div class="section-heading p-0 mb-3">
+        <div><span class="auth-kicker">RENCANA</span><h2>Target tabungan</h2></div>
+        <i class="bi bi-bullseye" aria-hidden="true"></i>
+      </div>
+      <div id="savingsGoalStatus" class="savings-goal-status"></div>
+      <form id="fSavingsGoal" class="no-print" novalidate>
+        <label class="form-label w-100">Target (Rp)
+          <input class="form-control mt-1" name="target_tabungan" type="number" min="1000" max="2147483647" step="1000" required>
+          <span class="invalid-feedback">Target minimal Rp1.000.</span>
+        </label>
+        <div class="d-flex flex-wrap gap-2 mt-2">
+          <button class="btn btn-primary" type="submit">Simpan target</button>
+          <button class="btn btn-light" type="button" id="clearSavingsGoal">Hapus target</button>
+        </div>
+      </form>
+    </section>
+    <section class="panel">
+      <div class="section-heading p-0 mb-3">
+        <div><span class="auth-kicker">PENARIKAN</span><h2>Ajukan penarikan</h2></div>
+        <i class="bi bi-cash-stack" aria-hidden="true"></i>
+      </div>
+      <form id="fWithdrawalRequest" novalidate>
+        <label class="form-label w-100">Jumlah (Rp)
+          <input class="form-control mt-1" name="jumlah" type="number" min="1000" step="500" required>
+          <span class="invalid-feedback">Jumlah minimal Rp1.000 dan tidak boleh melebihi saldo tersedia.</span>
+        </label>
+        <button class="btn btn-primary mt-2" type="submit"><i class="bi bi-send me-1"></i>Kirim permintaan</button>
+      </form>
+      <div id="withdrawalRequests" class="customer-request-list mt-3"></div>
+    </section>
+  </div>
+  <section class="panel customer-notifications mb-3">
+    <div class="section-heading">
+      <div><span class="auth-kicker">PEMBARUAN</span><h2>Notifikasi</h2></div>
+      <i class="bi bi-bell" aria-hidden="true"></i>
+    </div>
+    <div id="customerNotifications"></div>
+  </section>
+  <section class="panel customer-history">
+    <div class="section-heading">
+      <div><span class="auth-kicker">AKTIVITAS</span><h2>Riwayat transaksi</h2></div>
+      <i class="bi bi-clock-history" aria-hidden="true"></i>
+    </div>
+    <div class="customer-history-tools no-print">
+      <label>Dari tanggal<input id="customerFrom" class="form-control" type="date"></label>
+      <label>Sampai tanggal<input id="customerTo" class="form-control" type="date"></label>
+      <label>Jenis transaksi<select id="customerType" class="form-select"><option value="">Semua</option><option value="setor">Setoran</option><option value="tarik">Penarikan</option></select></label>
+      <button class="btn btn-outline-primary" type="button" id="exportCustomerStatement"><i class="bi bi-download me-1"></i>Ekspor CSV</button>
+      <button class="btn btn-outline-primary" type="button" id="printCustomerStatement"><i class="bi bi-printer me-1"></i>Cetak</button>
+    </div>
+    <div class="table-responsive">
+      <table class="table align-middle mb-0">
+        <thead><tr><th>Tanggal</th><th>Jenis</th><th>Keterangan</th><th class="text-end">Jumlah</th></tr></thead>
+        <tbody id="customerRows"></tbody>
+      </table>
+    </div>
+  </section>
+  <div class="modal fade" id="customerProfileModal" tabindex="-1" aria-labelledby="customerProfileTitle">
+    <div class="modal-dialog"><form id="fCustomerProfile" class="modal-content p-4" novalidate>
+      <h2 class="h5" id="customerProfileTitle">Ubah profil</h2>
+      <label class="form-label w-100">Nama lengkap<input class="form-control mt-1" name="nama" maxlength="120" required><span class="invalid-feedback">Nama wajib diisi (maksimal 120 karakter).</span></label>
+      <label class="form-label w-100">Email<input class="form-control mt-1" name="email" type="email" maxlength="255" required><span class="invalid-feedback">Masukkan email yang valid.</span></label>
+      <label class="form-label w-100">Alamat<input class="form-control mt-1" name="alamat" maxlength="120" required><span class="invalid-feedback">Alamat wajib diisi.</span></label>
+      <label class="form-label w-100">No. HP<input class="form-control mt-1" name="hp" type="tel" pattern="08[0-9]{8,11}" required><span class="invalid-feedback">Nomor harus diawali 08 dan berjumlah 10–13 digit.</span></label>
+      <div class="text-end mt-2"><button type="button" class="btn btn-light" data-bs-dismiss="modal">Batal</button> <button class="btn btn-primary" type="submit">Simpan profil</button></div>
+    </form></div>
+  </div>
+  <div class="modal fade" id="customerPasswordModal" tabindex="-1" aria-labelledby="customerPasswordTitle">
+    <div class="modal-dialog"><form id="fCustomerPassword" class="modal-content p-4" novalidate>
+      <h2 class="h5" id="customerPasswordTitle">Ubah kata sandi</h2>
+      <label class="form-label w-100">Kata sandi saat ini<input class="form-control mt-1" name="current_password" type="password" autocomplete="current-password" required><span class="invalid-feedback">Masukkan kata sandi saat ini.</span></label>
+      <label class="form-label w-100">Kata sandi baru<input class="form-control mt-1" name="password" type="password" minlength="8" maxlength="72" autocomplete="new-password" required><span class="invalid-feedback">Kata sandi baru harus terdiri dari 8–72 karakter.</span></label>
+      <label class="form-label w-100">Ulangi kata sandi baru<input class="form-control mt-1" name="password_confirmation" type="password" minlength="8" maxlength="72" autocomplete="new-password" required><span class="invalid-feedback">Ulangi kata sandi baru yang sama.</span></label>
+      <div class="text-end mt-2"><button type="button" class="btn btn-light" data-bs-dismiss="modal">Batal</button> <button class="btn btn-primary" type="submit">Perbarui kata sandi</button></div>
+    </form></div>
+  </div>
+</template>
+
+<template id="p-dashboard" data-title="Dashboard">
+<section class="hero mb-3"><div><h2 id="sapa"></h2><p id="ringkas"></p><div class="d-flex gap-2 flex-wrap"><a class="btn btn-sun" href="setoran.html"><i class="bi bi-plus-circle"></i> Catat setoran</a><a class="btn btn-ghost" href="penarikan.html"><i class="bi bi-cash-stack"></i> Tarik saldo</a></div></div><i class="bi bi-recycle hero-ic" aria-hidden="true"></i></section><div class="stats" id="stats"></div><div class="row g-3 mb-3"><div class="col-lg-8"><section class="panel h-100"><h2>Berat setoran per bulan (kg)</h2><div class="chart"><canvas id="c1"></canvas></div></section></div><div class="col-lg-4"><section class="panel h-100"><h2>Komposisi kategori</h2><div class="chart"><canvas id="c2"></canvas></div></section></div></div><div class="row g-3"><div class="col-lg-4"><section class="panel h-100"><h2>Nasabah teraktif</h2><ol class="rank" id="top"></ol></section></div><div class="col-lg-8"><section class="panel h-100"><h2>Transaksi terbaru</h2><div class="table-responsive"><table class="table align-middle mb-0"><thead><tr><th>Tanggal</th><th>Nasabah</th><th>Jenis</th><th>Keterangan</th><th class="text-end">Jumlah</th></tr></thead><tbody id="rows"></tbody></table></div></section></div></div>
+</template>
+
+<template id="p-nasabah" data-title="Nasabah">
+<div class="page-actions d-flex gap-2 mb-3">
+  <input id="cari" class="form-control narrow" placeholder="Cari nama atau alamat" aria-label="Cari">
+  <button class="btn btn-outline-primary ms-auto text-nowrap" id="pindai"><i class="bi bi-qr-code-scan" aria-hidden="true"></i> Pindai kartu</button>
+  <button class="btn btn-outline-primary text-nowrap" id="ekspor"><i class="bi bi-download" aria-hidden="true"></i> Ekspor CSV</button>
+  <button class="btn btn-primary text-nowrap" id="tambah"><i class="bi bi-plus-lg" aria-hidden="true"></i> Tambah nasabah</button>
+</div>
+<section class="panel mb-3">
+  <h2>Daftar nasabah</h2>
+  <div class="table-responsive"><table class="table align-middle mb-0"><thead><tr><th>Nama</th><th>Alamat</th><th>No. HP</th><th>Saldo</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+</section>
+<div class="modal fade" id="mScan" tabindex="-1" aria-labelledby="scanTitle">
+  <div class="modal-dialog"><div class="modal-content p-4">
+    <h2 class="h5" id="scanTitle">Pindai kartu anggota</h2>
+    <video id="vid" class="scan" playsinline muted hidden></video>
+    <p class="text-secondary small mt-2" id="scanInfo" role="status" aria-live="polite">Arahkan kamera ke kode QR pada kartu.</p>
+    <div class="d-flex gap-2 mb-3">
+      <button class="btn btn-outline-primary" id="ambilFoto" type="button"><i class="bi bi-camera" aria-hidden="true"></i> Ambil foto QR</button>
+      <input id="fotoQr" type="file" accept="image/*" capture="environment" class="visually-hidden" tabindex="-1" aria-hidden="true">
+    </div>
+    <div class="input-group">
+      <input class="form-control" id="kode" placeholder="Atau ketik kode, mis. BS-0003" aria-label="Kode kartu">
+      <button class="btn btn-primary" id="cariKode" type="button">Cari</button>
+    </div>
+  </div></div>
+</div>
+<div class="modal fade" id="mForm" tabindex="-1">
+  <div class="modal-dialog"><form class="modal-content p-4" id="fNasabah" novalidate>
+    <h2 class="h5">Data nasabah</h2>
+    <input type="hidden" name="id">
+    <div class="mb-3"><label class="form-label w-100">Nama<input class="form-control mt-1" name="nama" type="text" maxlength="120" required><span class="invalid-feedback">Nama wajib diisi (maksimal 120 karakter).</span></label></div>
+    <div class="mb-3"><label class="form-label w-100">Alamat<input class="form-control mt-1" name="alamat" type="text" maxlength="120" required><span class="invalid-feedback">Alamat wajib diisi (maksimal 120 karakter).</span></label></div>
+    <div class="mb-3"><label class="form-label w-100">No. HP<input class="form-control mt-1" name="hp" type="tel" pattern="08[0-9]{8,11}" title="Diawali 08, 10-13 digit" required><span class="invalid-feedback">Nomor harus diawali 08 dan berjumlah 10–13 digit.</span></label></div>
+    <div class="text-end"><button type="button" class="btn btn-light" data-bs-dismiss="modal">Batal</button> <button class="btn btn-primary">Simpan</button></div>
+  </form></div>
+</div>
+</template>
+
+<template id="p-detail" data-title="Detail nasabah">
+<a href="nasabah.html">Kembali ke daftar</a><div class="panel my-3" id="info"></div><section class="panel mb-3 kartu-wrap"><h2>Kartu anggota</h2><div class="d-flex flex-wrap align-items-center gap-3"><div class="kartu" id="kartu"></div><button class="btn btn-outline-primary no-print" id="cetakKartu"><i class="bi bi-printer"></i> Cetak kartu</button></div></section><section class="panel mb-3"><h2>Riwayat transaksi</h2><div class="table-responsive"><table class="table align-middle mb-0"><thead><tr><th>Tanggal</th><th>Nasabah</th><th>Jenis</th><th>Keterangan</th><th class="text-end">Jumlah</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+</template>
+
+<template id="p-kategori" data-title="Kategori sampah">
+<div class="d-flex mb-3"><button class="btn btn-primary ms-auto" id="tambah"><i class="bi bi-plus-lg" aria-hidden="true"></i> Tambah kategori</button></div><div class="row g-3" id="grid"></div><div class="modal fade" id="mKat" tabindex="-1"><div class="modal-dialog"><form class="modal-content p-4" id="fKat" novalidate><h2 class="h5">Data kategori</h2><input type="hidden" name="id"><div class="mb-3"><label class="form-label w-100">Nama<input class="form-control mt-1" name="nama" type="text" maxlength="120" required><span class="invalid-feedback">Nama kategori wajib diisi (maksimal 120 karakter).</span></label></div><div class="mb-3"><label class="form-label w-100">Harga per kg (Rp)<input class="form-control mt-1" name="harga" type="number" min="100" step="100" required><span class="invalid-feedback">Masukkan harga minimal Rp100 dengan kelipatan Rp100.</span></label></div><div class="mb-3"><label class="form-label w-100">Ikon<select class="form-select mt-1" name="icon" required></select><span class="invalid-feedback">Pilih ikon kategori.</span></label></div><div class="text-end"><button type="button" class="btn btn-light" data-bs-dismiss="modal">Batal</button> <button class="btn btn-primary">Simpan</button></div></form></div></div>
+</template>
+
+<template id="p-setoran" data-title="Setoran">
+<form id="fSetor" class="panel narrow transaction-form transaction-form-setor" novalidate><div class="transaction-heading"><span class="transaction-form-icon"><i class="bi bi-box-arrow-in-down" aria-hidden="true"></i></span><div><h2>Catat setoran</h2><p>Masukkan nasabah, kategori, dan berat sampah.</p></div></div><div class="mb-3"><label class="form-label w-100">Nasabah<select class="form-select mt-1" name="nid" required></select><span class="invalid-feedback">Pilih nasabah.</span></label></div><div class="mb-3"><label class="form-label w-100">Kategori<select class="form-select mt-1" name="kid" required></select><span class="invalid-feedback">Pilih kategori sampah.</span></label></div><div class="mb-3"><label class="form-label w-100">Berat (kg)<input class="form-control mt-1" name="berat" type="number" min="0.1" step="0.1" required><span class="invalid-feedback">Berat harus lebih dari 0 kg.</span></label></div><p class="total">Total <strong id="total">Rp0</strong></p><button class="btn btn-primary"><i class="bi bi-check2-circle me-1" aria-hidden="true"></i>Simpan setoran</button></form>
+</template>
+
+<template id="p-penarikan" data-title="Penarikan">
+<form id="fTarik" class="panel narrow transaction-form transaction-form-tarik" novalidate><div class="transaction-heading"><span class="transaction-form-icon"><i class="bi bi-cash-stack" aria-hidden="true"></i></span><div><h2>Catat penarikan</h2><p>Pastikan jumlah penarikan tidak melebihi saldo nasabah.</p></div></div><div class="mb-3"><label class="form-label w-100">Nasabah<select class="form-select mt-1" name="nid" required></select><span class="invalid-feedback">Pilih nasabah.</span></label></div><p class="total">Saldo <strong id="saldo">Rp0</strong></p><button type="button" class="btn btn-sm btn-light mb-3" id="semua">Tarik seluruh saldo</button><div class="mb-3"><label class="form-label w-100">Jumlah penarikan (Rp)<input class="form-control mt-1" name="jumlah" type="number" min="1000" step="500" required><span class="invalid-feedback">Masukkan jumlah minimal Rp1.000 dengan kelipatan Rp500, tidak melebihi saldo.</span></label></div><button class="btn btn-primary"><i class="bi bi-check2-circle me-1" aria-hidden="true"></i>Proses penarikan</button></form>
+</template>
+
+<template id="p-laporan" data-title="Laporan bulanan">
+<div class="d-flex flex-wrap gap-2 mb-3 no-print"><select id="bln" class="form-select w-auto" aria-label="Bulan"></select><select id="thn" class="form-select w-auto" aria-label="Tahun"></select><button class="btn btn-outline-primary ms-auto" id="ekspor"><i class="bi bi-download"></i> Ekspor CSV</button><button class="btn btn-primary" onclick="print()"><i class="bi bi-printer"></i> Cetak</button></div><div class="stats" id="stats"></div><section class="panel mb-3"><h2>Berat per kategori (kg)</h2><div class="chart"><canvas id="c1"></canvas></div></section><section class="panel mb-3"><h2>Rincian transaksi</h2><div class="table-responsive"><table class="table align-middle mb-0"><thead><tr><th>Tanggal</th><th>Nasabah</th><th>Jenis</th><th>Keterangan</th><th class="text-end">Jumlah</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+</template>
+
+<template id="p-withdrawals" data-title="Permintaan penarikan">
+<div class="d-flex flex-wrap gap-2 mb-3"><label class="form-label mb-0">Status<select id="withdrawalStatus" class="form-select"><option value="">Semua status</option><option value="pending">Menunggu</option><option value="approved">Disetujui</option><option value="rejected">Ditolak</option></select></label><span id="withdrawalLoading" class="text-secondary align-self-center ms-auto" role="status" hidden><span class="spinner-border spinner-border-sm me-1" aria-hidden="true"></span>Memuat…</span></div>
+<section class="panel"><h2>Daftar permintaan</h2><div class="table-responsive"><table class="table align-middle mb-0"><thead><tr><th>Nasabah</th><th>Diajukan</th><th class="text-end">Jumlah</th><th>Status</th><th>Catatan</th><th></th></tr></thead><tbody id="withdrawalRows"></tbody></table></div></section>
+<div class="modal fade" id="withdrawalReviewModal" tabindex="-1" aria-labelledby="withdrawalReviewTitle"><div class="modal-dialog"><form id="fWithdrawalReview" class="modal-content p-4" novalidate><h2 class="h5" id="withdrawalReviewTitle">Tinjau permintaan</h2><input type="hidden" name="id"><div class="alert alert-light" id="withdrawalReviewSummary"></div><label class="form-label w-100">Keputusan<select class="form-select mt-1" name="status" required><option value="approved">Setujui dan catat penarikan</option><option value="rejected">Tolak permintaan</option></select></label><label class="form-label w-100 mt-2">Catatan untuk nasabah (opsional)<textarea class="form-control mt-1" name="catatan_admin" maxlength="500" rows="3"></textarea></label><div class="text-end mt-2"><button type="button" class="btn btn-light" data-bs-dismiss="modal">Batal</button> <button class="btn btn-primary" type="submit">Simpan keputusan</button></div></form></div></div>
+</template>
+
+<template id="p-peringkat" data-title="Peringkat RT">
+<div class="d-flex gap-2 mb-3"><select id="per" class="form-select w-auto" aria-label="Periode"><option value="bulan">Bulan ini</option><option value="semua">Semua waktu</option></select></div><section class="panel mb-3"><h2>Berat setoran per RT (kg)</h2><div class="chart"><canvas id="c1"></canvas></div></section><section class="panel"><h2>Papan peringkat</h2><div class="table-responsive"><table class="table align-middle mb-0"><thead><tr><th>#</th><th>RT</th><th>Nasabah</th><th class="text-end">Berat</th><th class="text-end">Nilai setoran</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+</template>
+
+<div class="toast-container position-fixed bottom-0 end-0 p-3" id="toasts"></div>
+<script src="vendor/bootstrap.bundle.min.js"></script>
+<script src="vendor/qrcode.js"></script>
+<script src="vendor/jsQR.js"></script>
+<script src="vendor/chart.umd.js"></script>
+<script src="assets/js/router.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/pages.js"></script>
+<script>if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
+</body>
+</html>
