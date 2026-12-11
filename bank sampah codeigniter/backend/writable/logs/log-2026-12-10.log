@@ -1,0 +1,842 @@
+CRITICAL - 2026-12-10 17:24:16 --> ErrorException: Declaration of App\Controllers\AccountController::show() must be compatible with CodeIgniter\RESTful\ResourceController::show($id = null)
+[Method: CLI, Route: routes]
+in APPPATH\Controllers\AccountController.php on line 11.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2026-12-10 17:25:37 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(218): mysqli->real_connect('127.0.0.1', 'root', Object(SensitiveParameterValue), 'bank_sampah_lar...', 3306, '', 0)
+#1 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#5 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#9 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#10 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#11 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#12 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#13 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:255
+Stack trace:
+#0 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#4 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#8 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#9 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#10 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#11 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#12 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#13 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#14 {main}
+ERROR - 2026-12-10 17:26:47 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php:111
+Stack trace:
+#0 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(111): SQLite3->__construct('D:\\S1 Fadhil\\ba...')
+#1 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#2 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SELECT "NAME" F...')
+#5 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#6 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#7 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#8 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#9 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#10 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#11 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#12 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#13 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#14 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#15 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#16 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php:118
+Stack trace:
+#0 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#1 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SELECT "NAME" F...')
+#4 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#5 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#9 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#10 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#11 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#12 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#13 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+ERROR - 2026-12-10 17:27:02 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php:111
+Stack trace:
+#0 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(111): SQLite3->__construct('D:\\S1 Fadhil\\ba...')
+#1 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#2 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SELECT "NAME" F...')
+#5 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#6 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#7 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#8 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#9 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#10 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#11 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#12 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#13 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#14 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#15 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#16 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php:118
+Stack trace:
+#0 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#1 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SELECT "NAME" F...')
+#4 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#5 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#9 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#10 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#11 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#12 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#13 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+ERROR - 2026-12-10 18:08:57 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php:111
+Stack trace:
+#0 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(111): SQLite3->__construct('D:\\S1 Fadhil\\ba...')
+#1 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#2 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#5 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\app\Controllers\AuthController.php(14): CodeIgniter\Database\BaseBuilder->get()
+#6 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(976): App\Controllers\AuthController->login()
+#7 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#8 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(434): CodeIgniter\CodeIgniter->run()
+#10 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('D:\\S1 Fadhil\\ba...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php:118
+Stack trace:
+#0 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#1 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\app\Controllers\AuthController.php(14): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(976): App\Controllers\AuthController->login()
+#6 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#7 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(434): CodeIgniter\CodeIgniter->run()
+#9 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('D:\\S1 Fadhil\\ba...')
+#12 {main}
+CRITICAL - 2026-12-10 18:08:57 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: SQLite3 error: Unable to open database: unable to open database file
+[Method: POST, Route: api/login]
+in SYSTEMPATH\Database\BaseConnection.php on line 600.
+ 1 SYSTEMPATH\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `name` = :name:', [...], false)
+ 4 APPPATH\Controllers\AuthController.php(14): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\AuthController->login()
+ 6 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 7 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\S1 Fadhil\\bank sampah\\Bank-sampah-test\\bank-sampah-codeigniter\\public\\index.php')
+ERROR - 2026-12-10 18:12:22 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php:111
+Stack trace:
+#0 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(111): SQLite3->__construct('D:\\S1 Fadhil\\ba...')
+#1 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#2 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SELECT "NAME" F...')
+#5 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#6 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#7 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(705): CodeIgniter\Database\MigrationRunner->ensureTable()
+#8 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\MigrateStatus.php(111): CodeIgniter\Database\MigrationRunner->getHistory('')
+#9 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\MigrateStatus->run(Array)
+#10 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate:status', Array)
+#11 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#12 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#13 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php:118
+Stack trace:
+#0 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#1 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SELECT "NAME" F...')
+#4 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#5 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(705): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\MigrateStatus.php(111): CodeIgniter\Database\MigrationRunner->getHistory('')
+#8 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\MigrateStatus->run(Array)
+#9 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate:status', Array)
+#10 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#11 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+CRITICAL - 2026-12-10 18:12:22 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: SQLite3 error: Unable to open database: unable to open database file
+[Method: CLI, Route: migrate:status]
+in SYSTEMPATH\Database\BaseConnection.php on line 600.
+ 1 SYSTEMPATH\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SELECT "NAME" FROM "SQLITE_MASTER" WHERE "TYPE" = \'table\' AND "NAME" NOT LIKE \'sqlite!_%\' ESCAPE \'!\'')
+ 4 SYSTEMPATH\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+ 5 SYSTEMPATH\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+ 6 SYSTEMPATH\Database\MigrationRunner.php(705): CodeIgniter\Database\MigrationRunner->ensureTable()
+ 7 SYSTEMPATH\Commands\Database\MigrateStatus.php(111): CodeIgniter\Database\MigrationRunner->getHistory('')
+ 8 SYSTEMPATH\CLI\Commands.php(72): CodeIgniter\Commands\Database\MigrateStatus->run([])
+ 9 SYSTEMPATH\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate:status', [])
+10 SYSTEMPATH\Boot.php(461): CodeIgniter\CLI\Console->run()
+11 SYSTEMPATH\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+12 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+ERROR - 2026-12-10 18:12:22 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php:111
+Stack trace:
+#0 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(111): SQLite3->__construct('D:\\S1 Fadhil\\ba...')
+#1 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#2 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SELECT "NAME" F...')
+#5 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\ShowTableInfo.php(119): CodeIgniter\Database\BaseConnection->listTables()
+#6 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\ShowTableInfo->run(Array)
+#7 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('db:table', Array)
+#8 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#9 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#10 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php:118
+Stack trace:
+#0 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#1 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SELECT "NAME" F...')
+#4 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\ShowTableInfo.php(119): CodeIgniter\Database\BaseConnection->listTables()
+#5 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\ShowTableInfo->run(Array)
+#6 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('db:table', Array)
+#7 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#8 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#9 D:\S1 Fadhil\bank sampah\Bank-sampah-test\bank-sampah-codeigniter\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-12-10 18:12:22 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: SQLite3 error: Unable to open database: unable to open database file
+[Method: CLI, Route: db:table/users]
+in SYSTEMPATH\Database\BaseConnection.php on line 600.
+ 1 SYSTEMPATH\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SELECT "NAME" FROM "SQLITE_MASTER" WHERE "TYPE" = \'table\' AND "NAME" NOT LIKE \'sqlite!_%\' ESCAPE \'!\'')
+ 4 SYSTEMPATH\Commands\Database\ShowTableInfo.php(119): CodeIgniter\Database\BaseConnection->listTables()
+ 5 SYSTEMPATH\CLI\Commands.php(72): CodeIgniter\Commands\Database\ShowTableInfo->run([...])
+ 6 SYSTEMPATH\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('db:table', [...])
+ 7 SYSTEMPATH\Boot.php(461): CodeIgniter\CLI\Console->run()
+ 8 SYSTEMPATH\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 9 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+ERROR - 2026-12-10 18:16:40 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php:111
+Stack trace:
+#0 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(111): SQLite3->__construct('C:\\laragon\\www\\...')
+#1 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#2 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SELECT "NAME" F...')
+#5 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#6 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#7 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#8 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#9 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#10 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#11 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#12 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#13 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#14 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#15 C:\laragon\www\bank-sampah-codeigniter\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#16 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php:118
+Stack trace:
+#0 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#1 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SELECT "NAME" F...')
+#4 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#5 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#9 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#10 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#11 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#12 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#13 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 C:\laragon\www\bank-sampah-codeigniter\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+ERROR - 2026-12-10 18:17:37 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php:111
+Stack trace:
+#0 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(111): SQLite3->__construct('C:\\laragon\\www\\...')
+#1 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#2 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SELECT "NAME" F...')
+#5 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#6 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#7 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#8 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#9 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#10 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#11 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#12 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#13 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#14 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#15 C:\laragon\www\bank-sampah-codeigniter\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#16 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php:118
+Stack trace:
+#0 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#1 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SELECT "NAME" F...')
+#4 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#5 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#9 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#10 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#11 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#12 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#13 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 C:\laragon\www\bank-sampah-codeigniter\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+ERROR - 2026-12-10 18:20:20 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php:111
+Stack trace:
+#0 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(111): SQLite3->__construct('C:\\laragon\\www\\...')
+#1 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#2 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#5 C:\laragon\www\bank-sampah-codeigniter\app\Controllers\AuthController.php(14): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(976): App\Controllers\AuthController->login()
+#7 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#8 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(434): CodeIgniter\CodeIgniter->run()
+#10 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\laragon\www\bank-sampah-codeigniter\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\laragon\\www\\...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php:118
+Stack trace:
+#0 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#1 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\laragon\www\bank-sampah-codeigniter\app\Controllers\AuthController.php(14): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(976): App\Controllers\AuthController->login()
+#6 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#7 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(434): CodeIgniter\CodeIgniter->run()
+#9 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\laragon\www\bank-sampah-codeigniter\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\laragon\\www\\...')
+#12 {main}
+CRITICAL - 2026-12-10 18:20:20 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: SQLite3 error: Unable to open database: unable to open database file
+[Method: POST, Route: api/login]
+in SYSTEMPATH\Database\BaseConnection.php on line 600.
+ 1 SYSTEMPATH\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `name` = :name:', [...], false)
+ 4 APPPATH\Controllers\AuthController.php(14): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\AuthController->login()
+ 6 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 7 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\bank-sampah-codeigniter\\public\\index.php')
+ERROR - 2026-12-10 18:20:30 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php:111
+Stack trace:
+#0 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(111): SQLite3->__construct('C:\\laragon\\www\\...')
+#1 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#2 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#5 C:\laragon\www\bank-sampah-codeigniter\app\Controllers\AuthController.php(14): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(976): App\Controllers\AuthController->login()
+#7 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#8 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(434): CodeIgniter\CodeIgniter->run()
+#10 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\laragon\www\bank-sampah-codeigniter\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\laragon\\www\\...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php:118
+Stack trace:
+#0 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#1 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\laragon\www\bank-sampah-codeigniter\app\Controllers\AuthController.php(14): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(976): App\Controllers\AuthController->login()
+#6 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#7 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(434): CodeIgniter\CodeIgniter->run()
+#9 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\laragon\www\bank-sampah-codeigniter\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\laragon\\www\\...')
+#12 {main}
+CRITICAL - 2026-12-10 18:20:30 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: SQLite3 error: Unable to open database: unable to open database file
+[Method: POST, Route: api/login]
+in SYSTEMPATH\Database\BaseConnection.php on line 600.
+ 1 SYSTEMPATH\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `name` = :name:', [...], false)
+ 4 APPPATH\Controllers\AuthController.php(14): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\AuthController->login()
+ 6 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 7 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\bank-sampah-codeigniter\\public\\index.php')
+ERROR - 2026-12-10 18:24:50 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php:111
+Stack trace:
+#0 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(111): SQLite3->__construct('C:\\laragon\\www\\...')
+#1 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#2 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#5 C:\laragon\www\bank-sampah-codeigniter\app\Controllers\AuthController.php(14): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(976): App\Controllers\AuthController->login()
+#7 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#8 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(434): CodeIgniter\CodeIgniter->run()
+#10 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\laragon\www\bank-sampah-codeigniter\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\laragon\\www\\...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php:118
+Stack trace:
+#0 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#1 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\laragon\www\bank-sampah-codeigniter\app\Controllers\AuthController.php(14): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(976): App\Controllers\AuthController->login()
+#6 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#7 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(434): CodeIgniter\CodeIgniter->run()
+#9 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\laragon\www\bank-sampah-codeigniter\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\laragon\\www\\...')
+#12 {main}
+CRITICAL - 2026-12-10 18:24:50 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: SQLite3 error: Unable to open database: unable to open database file
+[Method: POST, Route: api/login]
+in SYSTEMPATH\Database\BaseConnection.php on line 600.
+ 1 SYSTEMPATH\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseConnection.php(815): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `name` = :name:', [...], false)
+ 4 APPPATH\Controllers\AuthController.php(14): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\AuthController->login()
+ 6 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 7 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\bank-sampah-codeigniter\\public\\index.php')
+ERROR - 2026-12-10 18:26:41 --> Unknown column 'namespace' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('SELECT *
+FROM `migrations`
+WHERE `namespace` = \'App\'
+ORDER BY `id` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `migrations`
+WHERE `namespace` = \'App\'
+ORDER BY `id` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `migrations`
+WHERE `namespace` = \'App\'
+ORDER BY `id` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `migrations`
+WHERE `namespace` = :namespace:
+ORDER BY `id` ASC', [...], false)
+ 5 SYSTEMPATH\Database\MigrationRunner.php(719): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\Database\MigrationRunner.php(195): CodeIgniter\Database\MigrationRunner->getHistory('')
+ 7 SYSTEMPATH\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(null)
+ 8 SYSTEMPATH\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+ 9 SYSTEMPATH\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+10 SYSTEMPATH\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run([])
+11 SYSTEMPATH\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', [])
+12 SYSTEMPATH\Boot.php(461): CodeIgniter\CLI\Console->run()
+13 SYSTEMPATH\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+14 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+WARNING - 2026-12-10 18:29:09 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\bank-sampah-codeigniter\\public\\index.php')
+WARNING - 2026-12-10 18:29:17 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\bank-sampah-codeigniter\\public\\index.php')
+WARNING - 2026-12-10 18:29:55 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\bank-sampah-codeigniter\\public\\index.php')
+WARNING - 2026-12-10 18:30:01 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\bank-sampah-codeigniter\\public\\index.php')
+WARNING - 2026-12-10 18:30:05 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\bank-sampah-codeigniter\\public\\index.php')
+WARNING - 2026-12-10 18:30:07 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\bank-sampah-codeigniter\\public\\index.php')
+WARNING - 2026-12-10 18:32:12 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\bank-sampah-codeigniter\\public\\index.php')
+WARNING - 2026-12-10 18:32:17 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\bank-sampah-codeigniter\\public\\index.php')
+ERROR - 2026-12-10 18:46:59 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(218): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'bank_sampah_ci4', 3306, '', 0)
+#1 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1745): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\laragon\www\bank-sampah-codeigniter\app\Controllers\AuthController.php(49): CodeIgniter\Database\BaseBuilder->countAllResults()
+#5 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(976): App\Controllers\AuthController->register()
+#6 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#7 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(434): CodeIgniter\CodeIgniter->run()
+#9 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\laragon\www\bank-sampah-codeigniter\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\laragon\\www\\...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:255
+Stack trace:
+#0 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1745): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#3 C:\laragon\www\bank-sampah-codeigniter\app\Controllers\AuthController.php(49): CodeIgniter\Database\BaseBuilder->countAllResults()
+#4 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(976): App\Controllers\AuthController->register()
+#5 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#6 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(434): CodeIgniter\CodeIgniter->run()
+#8 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\laragon\www\bank-sampah-codeigniter\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\laragon\www\bank-sampah-codeigniter\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\laragon\\www\\...')
+#11 {main}
+CRITICAL - 2026-12-10 18:46:59 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: api/register]
+in SYSTEMPATH\Database\BaseConnection.php on line 600.
+ 1 SYSTEMPATH\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1745): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `users`
+WHERE `name` = :name:', [...], false)
+ 3 APPPATH\Controllers\AuthController.php(49): CodeIgniter\Database\BaseBuilder->countAllResults()
+ 4 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\AuthController->register()
+ 5 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 6 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\bank-sampah-codeigniter\\public\\index.php')
+WARNING - 2026-12-10 18:57:56 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/account', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\bank-sampah-codeigniter\\public\\index.php')
+WARNING - 2026-12-10 18:59:09 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\bank-sampah-codeigniter\\public\\index.php')
+WARNING - 2026-12-10 18:59:13 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\bank-sampah-codeigniter\\public\\index.php')
+WARNING - 2026-12-10 19:08:26 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-10 19:10:43 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-10 19:11:36 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-10 19:11:36 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/admin/withdrawal-requests', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-10 19:12:14 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-10 19:12:15 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/admin/withdrawal-requests', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-10 19:12:19 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-10 19:12:22 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-10 19:12:46 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-10 19:12:55 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-10 19:13:04 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-10 19:13:10 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-10 19:13:18 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-10 19:13:32 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-10 19:14:20 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-10 19:14:23 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-10 19:14:24 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-10 19:14:29 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-12-10 19:14:29 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ')' at line 3
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('SELECT *
+FROM `nasabah`
+WHERE `id` NOT IN ()', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `nasabah`
+WHERE `id` NOT IN ()')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `nasabah`
+WHERE `id` NOT IN ()')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `nasabah`
+WHERE `id` NOT IN :id:', [...], false)
+ 5 APPPATH\Controllers\DataController.php(131): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\DataController->update()
+ 7 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DataController))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-10 19:14:29 --> Error: Call to a member function getResultArray() on false
+[Method: PUT, Route: api/data]
+in APPPATH\Controllers\DataController.php on line 131.
+ 1 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\DataController->update()
+ 2 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DataController))
+ 3 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-10 19:15:23 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-10 19:15:58 --> [DEPRECATED] Creation of dynamic property CodeIgniter\HTTP\IncomingRequest::$user is deprecated in APPPATH\Filters\BearerAuth.php on line 36.
+ 1 SYSTEMPATH\Filters\Filters.php(242): App\Filters\BearerAuth->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 2 SYSTEMPATH\Filters\Filters.php(222): CodeIgniter\Filters\Filters->runBefore([...])
+ 3 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\Filters\Filters->run('api/data', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
